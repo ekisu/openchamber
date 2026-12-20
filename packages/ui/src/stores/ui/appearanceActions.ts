@@ -14,6 +14,7 @@ export const createAppearanceActions: UIStoreSlice<
   | 'setCustomMonoFont'
   | 'setUiFontWeight'
   | 'setPadding'
+  | 'setChatLineHeight'
   | 'setCornerRadius'
   | 'applyTypography'
   | 'applyPadding'
@@ -72,6 +73,12 @@ export const createAppearanceActions: UIStoreSlice<
     get().applyPadding();
   },
 
+  setChatLineHeight: (size) => {
+    const clampedSize = Math.max(80, Math.min(160, size));
+    set({ chatLineHeight: clampedSize });
+    get().applyPadding();
+  },
+
   setCornerRadius: (radius) => {
     set({ cornerRadius: radius });
   },
@@ -98,17 +105,33 @@ export const createAppearanceActions: UIStoreSlice<
   },
 
   applyPadding: () => {
-    const { padding } = get();
+    const { padding, chatLineHeight } = get();
     const root = document.documentElement;
 
     const scale = padding / 100;
+    const chatScale = chatLineHeight / 100;
+
+    if (chatScale === 1) {
+      root.style.removeProperty('--chat-line-height-scale');
+    } else {
+      root.style.setProperty('--chat-line-height-scale', chatScale.toFixed(3));
+    }
 
     if (scale === 1) {
       root.style.removeProperty('--padding-scale');
       root.style.removeProperty('--line-height-tight');
       root.style.removeProperty('--line-height-normal');
-      root.style.removeProperty('--line-height-relaxed');
       root.style.removeProperty('--line-height-loose');
+      root.style.removeProperty('--leading-tight');
+      root.style.removeProperty('--leading-normal');
+      root.style.removeProperty('--leading-loose');
+      if (chatScale === 1) {
+        root.style.removeProperty('--line-height-relaxed');
+        root.style.removeProperty('--leading-relaxed');
+      } else {
+        root.style.setProperty('--line-height-relaxed', (1.625 * chatScale).toFixed(3));
+        root.style.setProperty('--leading-relaxed', (1.625 * chatScale).toFixed(3));
+      }
       return;
     }
 
@@ -120,8 +143,12 @@ export const createAppearanceActions: UIStoreSlice<
 
     root.style.setProperty('--line-height-tight', (1.25 * lineHeightScale).toFixed(3));
     root.style.setProperty('--line-height-normal', (1.5 * lineHeightScale).toFixed(3));
-    root.style.setProperty('--line-height-relaxed', (1.625 * lineHeightScale).toFixed(3));
+    root.style.setProperty('--line-height-relaxed', (1.625 * lineHeightScale * chatScale).toFixed(3));
     root.style.setProperty('--line-height-loose', (2 * lineHeightScale).toFixed(3));
+    root.style.setProperty('--leading-tight', (1.25 * lineHeightScale).toFixed(3));
+    root.style.setProperty('--leading-normal', (1.5 * lineHeightScale).toFixed(3));
+    root.style.setProperty('--leading-relaxed', (1.625 * lineHeightScale * chatScale).toFixed(3));
+    root.style.setProperty('--leading-loose', (2 * lineHeightScale).toFixed(3));
   },
 
   applyTheme: () => {

@@ -2475,6 +2475,8 @@ export const settingsDict = {
   'settings.openchamber.visual.actions.resetTerminalFontSizeAria': 'Terminal yazı boyutunu sıfırla',
   'settings.openchamber.visual.actions.resetEditorFontSizeAria': 'Editör yazı boyutunu sıfırla',
   'settings.openchamber.visual.field.spacingDensity': 'Aralık Yoğunluğu',
+  'settings.openchamber.visual.field.chatLineHeight': 'Sohbet satır yüksekliği',
+  'settings.openchamber.visual.actions.resetChatLineHeightAria': 'Sohbet satır yüksekliğini sıfırla',
   'settings.openchamber.visual.actions.resetSpacingAria': 'Aralığı sıfırla',
   'settings.openchamber.visual.field.inputBarOffset': 'Giriş Çubuğu Ofseti',
   'settings.openchamber.visual.field.inputBarOffsetTooltip': 'Ana ekran çubuğu gibi işletim sistemi düzeyindeki ekran engellerinden kaçınmak için giriş çubuğunu yukarı kaldırır.',

@@ -2616,6 +2616,8 @@ export const settingsDict = {
   'settings.openchamber.visual.actions.resetTerminalFontSizeAria': 'איפוס גודל גופן המסוף',
   'settings.openchamber.visual.actions.resetEditorFontSizeAria': 'איפוס גודל גופן העורך',
   'settings.openchamber.visual.field.spacingDensity': 'צפיפות ריווח',
+  'settings.openchamber.visual.field.chatLineHeight': 'גובה שורת הצ׳אט',
+  'settings.openchamber.visual.actions.resetChatLineHeightAria': 'אפס את גובה שורת הצ׳אט',
   'settings.openchamber.visual.actions.resetSpacingAria': 'איפוס הריווח',
   'settings.openchamber.visual.field.inputBarOffset': 'הגבהת שורת הקלט',
   'settings.openchamber.visual.field.inputBarOffsetTooltip': 'הגבהת שורת הקלט כדי שרכיבי מערכת על המסך, כמו פס הבית, לא יסתירו אותה.',

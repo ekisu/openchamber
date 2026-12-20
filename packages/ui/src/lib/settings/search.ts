@@ -226,6 +226,12 @@ const SETTINGS_SEARCH_ITEMS: readonly SettingsSearchItem[] = [
     keywords: ['density', 'compact', 'comfortable', 'spacing'],
   },
   {
+    id: 'appearance.chat-line-height',
+    page: 'appearance',
+    titleKey: 'settings.openchamber.visual.field.chatLineHeight',
+    keywords: ['chat', 'line height', 'leading', 'text spacing', 'messages'],
+  },
+  {
     id: 'appearance.input-bar-offset',
     page: 'appearance',
     titleKey: 'settings.openchamber.visual.field.inputBarOffset',

@@ -170,6 +170,8 @@ export const OpenChamberVisualSettings: React.FC<OpenChamberVisualSettingsProps>
     const webFontsBlocked = useEnterpriseMode();
     const padding = useUIStore(state => state.padding);
     const setPadding = useUIStore(state => state.setPadding);
+    const chatLineHeight = useUIStore(state => state.chatLineHeight);
+    const setChatLineHeight = useUIStore(state => state.setChatLineHeight);
     const inputBarOffset = useUIStore(state => state.inputBarOffset);
     const setInputBarOffset = useUIStore(state => state.setInputBarOffset);
     const mobileKeyboardMode = useUIStore(state => state.mobileKeyboardMode);
@@ -613,6 +615,36 @@ export const OpenChamberVisualSettings: React.FC<OpenChamberVisualSettingsProps>
                                                 disabled={padding === 100}
                                                 className={SETTINGS_ICON_BUTTON_CLASS}
                                                 aria-label={t('settings.openchamber.visual.actions.resetSpacingAria')}
+                                                title={t('settings.common.actions.reset')}
+                                            >
+                                                <Icon name="restart" className="h-3.5 w-3.5" />
+                                            </Button>
+                                        </div>
+                                    </SettingsStackedField>
+                                )}
+                                {shouldShow('spacing') && (
+                                    <SettingsStackedField
+                                        label={t('settings.openchamber.visual.field.chatLineHeight')}
+                                        settingsItem="appearance.chat-line-height"
+                                        controlClassName="w-full"
+                                    >
+                                        <div className={SETTINGS_NUMBER_STEPPER_ROW_CLASS}>
+                                            <NumberInput
+                                                value={chatLineHeight}
+                                                onValueChange={setChatLineHeight}
+                                                min={80}
+                                                max={160}
+                                                step={5}
+                                                className={SETTINGS_NUMBER_INPUT_CLASS}
+                                            />
+                                            <span className={SETTINGS_NUMBER_UNIT_CLASS}>%</span>
+                                            <Button size="sm"
+                                                type="button"
+                                                variant="ghost"
+                                                onClick={() => setChatLineHeight(100)}
+                                                disabled={chatLineHeight === 100}
+                                                className={SETTINGS_ICON_BUTTON_CLASS}
+                                                aria-label={t('settings.openchamber.visual.actions.resetChatLineHeightAria')}
                                                 title={t('settings.common.actions.reset')}
                                             >
                                                 <Icon name="restart" className="h-3.5 w-3.5" />

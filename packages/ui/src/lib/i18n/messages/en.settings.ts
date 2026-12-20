@@ -2645,6 +2645,8 @@ export const settingsDict = {
   'settings.openchamber.visual.actions.resetTerminalFontSizeAria': 'Reset terminal font size',
   'settings.openchamber.visual.actions.resetEditorFontSizeAria': 'Reset editor font size',
   'settings.openchamber.visual.field.spacingDensity': 'Spacing density',
+  'settings.openchamber.visual.field.chatLineHeight': 'Chat line height',
+  'settings.openchamber.visual.actions.resetChatLineHeightAria': 'Reset chat line height',
   'settings.openchamber.visual.actions.resetSpacingAria': 'Reset spacing',
   'settings.openchamber.visual.field.inputBarOffset': 'Input bar offset',
   'settings.openchamber.visual.field.inputBarOffsetTooltip': 'Raise input bar to avoid OS-level screen obstructions like home bars.',

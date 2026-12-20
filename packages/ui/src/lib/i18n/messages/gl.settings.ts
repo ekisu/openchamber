@@ -2585,6 +2585,8 @@ export const settingsDict = {
   "settings.openchamber.visual.actions.resetTerminalFontSizeAria": "Restablecer o tamaño da fonte do terminal",
   "settings.openchamber.visual.actions.resetEditorFontSizeAria": "Restablecer o tamaño da fonte do editor",
   "settings.openchamber.visual.field.spacingDensity": "Densidade do espazado",
+  "settings.openchamber.visual.field.chatLineHeight": "Altura de liña do chat",
+  "settings.openchamber.visual.actions.resetChatLineHeightAria": "Restablecer a altura de liña do chat",
   "settings.openchamber.visual.actions.resetSpacingAria": "Restablecer o espazado",
   "settings.openchamber.visual.field.inputBarOffset": "Desprazamento da barra de entrada",
   "settings.openchamber.visual.field.inputBarOffsetTooltip": "Elevar a barra de entrada para evitar obstáculos na pantalla do sistema operativo, como as barras de inicio.",

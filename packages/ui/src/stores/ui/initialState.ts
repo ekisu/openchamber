@@ -138,6 +138,7 @@ export const createInitialUIState = (): Pick<UIStore,
   | 'customMonoFont'
   | 'uiFontWeight'
   | 'padding'
+  | 'chatLineHeight'
   | 'cornerRadius'
   | 'inputBarOffset'
   | 'mobileKeyboardMode'
@@ -387,6 +388,7 @@ export const createInitialUIState = (): Pick<UIStore,
   customMonoFont: '',
   uiFontWeight: DEFAULT_UI_FONT_WEIGHT,
   padding: 100,
+  chatLineHeight: 100,
   cornerRadius: 18,
   inputBarOffset: 0,
   mobileKeyboardMode: getStoredMobileKeyboardMode(),

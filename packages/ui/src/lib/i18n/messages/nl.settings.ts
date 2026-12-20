@@ -2618,6 +2618,8 @@ export const settingsDict = {
   'settings.openchamber.visual.actions.resetTerminalFontSizeAria': 'Lettergrootte van de terminal terugzetten',
   'settings.openchamber.visual.actions.resetEditorFontSizeAria': 'Lettergrootte van de editor terugzetten',
   'settings.openchamber.visual.field.spacingDensity': 'Ruimtedichtheid',
+  'settings.openchamber.visual.field.chatLineHeight': 'Regelhoogte van de chat',
+  'settings.openchamber.visual.actions.resetChatLineHeightAria': 'Regelhoogte van de chat resetten',
   'settings.openchamber.visual.actions.resetSpacingAria': 'Ruimte terugzetten',
   'settings.openchamber.visual.field.inputBarOffset': 'Verschuiving van de invoerbalk',
   'settings.openchamber.visual.field.inputBarOffsetTooltip': 'Verhoog de invoerbalk om obstakels op schermniveau van het besturingssysteem, zoals thuisbalken, te vermijden.',

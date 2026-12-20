@@ -11,12 +11,13 @@ export const ThemeProvider: React.FC<ThemeProviderProps> = ({ children }) => {
   const fontSize = useUIStore((state) => state.fontSize);
   const applyTypography = useUIStore((state) => state.applyTypography);
   const padding = useUIStore((state) => state.padding);
+  const chatLineHeight = useUIStore((state) => state.chatLineHeight);
   const applyPadding = useUIStore((state) => state.applyPadding);
 
   React.useLayoutEffect(() => {
     applyTypography();
     applyPadding();
-  }, [fontSize, applyTypography, padding, applyPadding]);
+  }, [fontSize, applyTypography, padding, chatLineHeight, applyPadding]);
 
   React.useEffect(() => {
     const handleZoom = (event: Event) => {

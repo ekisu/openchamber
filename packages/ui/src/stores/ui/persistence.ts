@@ -397,6 +397,7 @@ const uiStorePersistOptions = {
     customMonoFont: state.customMonoFont,
     uiFontWeight: state.uiFontWeight,
     padding: state.padding,
+    chatLineHeight: state.chatLineHeight,
     cornerRadius: state.cornerRadius,
     favoriteModels: state.favoriteModels,
     hiddenModels: state.hiddenModels,

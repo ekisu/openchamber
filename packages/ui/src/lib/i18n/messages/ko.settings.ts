@@ -2595,6 +2595,8 @@ export const settingsDict = {
   'settings.openchamber.visual.actions.resetTerminalFontSizeAria': '터미널 폰트 크기 초기화',
   'settings.openchamber.visual.actions.resetEditorFontSizeAria': '에디터 폰트 크기 초기화',
   'settings.openchamber.visual.field.spacingDensity': '간격 밀도',
+  'settings.openchamber.visual.field.chatLineHeight': '채팅 줄 높이',
+  'settings.openchamber.visual.actions.resetChatLineHeightAria': '채팅 줄 높이 재설정',
   'settings.openchamber.visual.actions.resetSpacingAria': '간격 초기화',
   'settings.openchamber.visual.field.inputBarOffset': '입력 바 오프셋',
   'settings.openchamber.visual.field.inputBarOffsetTooltip': '홈 바 같은 OS 수준 화면 가림 요소를 피하도록 입력 바를 올립니다.',

@@ -2616,6 +2616,8 @@ export const settingsDict = {
   'settings.openchamber.visual.actions.resetTerminalFontSizeAria': 'إعادة تعيين حجم خط الطرفية',
   'settings.openchamber.visual.actions.resetEditorFontSizeAria': 'إعادة تعيين حجم خط المحرر',
   'settings.openchamber.visual.field.spacingDensity': 'كثافة التباعد',
+  'settings.openchamber.visual.field.chatLineHeight': 'ارتفاع سطر المحادثة',
+  'settings.openchamber.visual.actions.resetChatLineHeightAria': 'إعادة تعيين ارتفاع سطر المحادثة',
   'settings.openchamber.visual.actions.resetSpacingAria': 'إعادة تعيين التباعد',
   'settings.openchamber.visual.field.inputBarOffset': 'إزاحة شريط الإدخال',
   'settings.openchamber.visual.field.inputBarOffsetTooltip': 'رفع شريط الإدخال لتجنّب عناصر النظام التي تغطي الشاشة مثل شريط الرئيسية.',

@@ -2595,6 +2595,8 @@ export const settingsDict = {
   'settings.openchamber.visual.actions.resetTerminalFontSizeAria': '重置终端字体大小',
   'settings.openchamber.visual.actions.resetEditorFontSizeAria': '重置编辑器字体大小',
   'settings.openchamber.visual.field.spacingDensity': '间距密度',
+  'settings.openchamber.visual.field.chatLineHeight': '聊天行高',
+  'settings.openchamber.visual.actions.resetChatLineHeightAria': '重置聊天行高',
   'settings.openchamber.visual.actions.resetSpacingAria': '重置间距',
   'settings.openchamber.visual.field.inputBarOffset': '输入栏偏移',
   'settings.openchamber.visual.field.inputBarOffsetTooltip': '上移输入栏以避开系统级遮挡（如底部手势条）。',

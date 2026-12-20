@@ -2595,6 +2595,8 @@ export const settingsDict = {
   "settings.openchamber.visual.actions.resetTerminalFontSizeAria": "Скинути розмір шрифту терміналу",
   "settings.openchamber.visual.actions.resetEditorFontSizeAria": "Скинути розмір шрифту редактора",
   "settings.openchamber.visual.field.spacingDensity": "Щільність інтервалу",
+  "settings.openchamber.visual.field.chatLineHeight": "Висота рядка чату",
+  "settings.openchamber.visual.actions.resetChatLineHeightAria": "Скинути висоту рядка чату",
   "settings.openchamber.visual.actions.resetSpacingAria": "Скинути інтервал",
   "settings.openchamber.visual.field.inputBarOffset": "Зміщення панелі вводу",
   "settings.openchamber.visual.field.inputBarOffsetTooltip": "Підніміть панель вводу, щоб вона не перекривалася системними елементами, наприклад домашньою панеллю.",

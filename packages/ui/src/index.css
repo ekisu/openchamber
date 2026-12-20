@@ -292,7 +292,7 @@ button,
    whole pixels keeps content growth on the pixel grid. */
 .message-content-text.leading-relaxed,
 .message-content-text .leading-relaxed {
-  line-height: round(1.625em, 1px);
+  line-height: round(calc(1.625em * var(--chat-line-height-scale, 1)), 1px);
 }
 
 /* Resolve prose per paragraph, including plain-text fallbacks. Keep direction
@@ -1448,7 +1448,7 @@ diffs-container {
 .tool-prose-text {
   font-family: var(--font-sans);
   font-size: var(--text-meta);
-  line-height: round(1.625em, 1px);
+  line-height: round(calc(1.625em * var(--chat-line-height-scale, 1)), 1px);
 }
 
 /* VSCode: tool cards should honor semantic code sizing, even when syntax themes inject sizes. */
@@ -1816,7 +1816,7 @@ diffs-container {
 .markdown-content {
   font-family: var(--font-sans);
   font-size: var(--text-markdown);
-  line-height: round(1.625em, 1px);
+  line-height: round(calc(1.625em * var(--chat-line-height-scale, 1)), 1px);
 }
 
 /* Prose sits one small step under the full text colour, so headings, which
@@ -2090,10 +2090,10 @@ diffs-container {
 .markdown-content h4,
 .markdown-content h5,
 .markdown-content h6 {
-  margin: 1.25rem 0 0.5rem;
+  margin: calc(1.25rem * var(--chat-line-height-scale, 1)) 0 calc(0.5rem * var(--chat-line-height-scale, 1));
   color: var(--foreground);
   font-weight: 600;
-  line-height: 1.3;
+  line-height: calc(1.3 * var(--chat-line-height-scale, 1));
 }
 
 .markdown-content h1 {

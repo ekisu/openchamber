@@ -2628,6 +2628,8 @@ export const settingsDict = {
   'settings.openchamber.visual.actions.resetTerminalFontSizeAria': 'ターミナルフォントサイズをリセット',
   'settings.openchamber.visual.actions.resetEditorFontSizeAria': 'エディターフォントサイズをリセット',
   'settings.openchamber.visual.field.spacingDensity': '間隔の密度',
+  'settings.openchamber.visual.field.chatLineHeight': 'チャットの行の高さ',
+  'settings.openchamber.visual.actions.resetChatLineHeightAria': 'チャットの行の高さをリセット',
   'settings.openchamber.visual.actions.resetSpacingAria': '間隔をリセット',
   'settings.openchamber.visual.field.inputBarOffset': '入力バーオフセット',
   'settings.openchamber.visual.field.inputBarOffsetTooltip': 'ホームバーなどの OS レベルの画面障害物を避けるため入力バーを上げます。',

@@ -2553,6 +2553,8 @@ export const settingsDict = {
   'settings.openchamber.visual.actions.resetTerminalFontSizeAria': 'Schriftgröße des Terminals zurücksetzen',
   'settings.openchamber.visual.actions.resetEditorFontSizeAria': 'Schriftgröße des Editors zurücksetzen',
   'settings.openchamber.visual.field.spacingDensity': 'Abstandsdichte',
+  'settings.openchamber.visual.field.chatLineHeight': 'Zeilenhöhe des Chats',
+  'settings.openchamber.visual.actions.resetChatLineHeightAria': 'Zeilenhöhe des Chats zurücksetzen',
   'settings.openchamber.visual.actions.resetSpacingAria': 'Abstände zurücksetzen',
   'settings.openchamber.visual.field.inputBarOffset': 'Versatz der Eingabeleiste',
   'settings.openchamber.visual.field.inputBarOffsetTooltip': 'Eingabeleiste anheben, um Bildschirmverdeckungen auf Betriebssystemebene wie Home-Bars zu vermeiden.',
